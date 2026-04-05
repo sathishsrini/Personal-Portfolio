@@ -79,7 +79,7 @@ export const PROJECTS = [
 
 export const CONTACT = {
 	name: 'Sathish S',
-	image: pass,
+	image: '/assets/passport.jpg',
 	address: '5/317, Gandiji Street, Nagathamman Nagar, Thiruninravur - 602024',
 	phoneNo: '+91 9962242351 ',
 	email: 'sathishsrini499@gmail.com',
@@ -90,7 +90,7 @@ export const COURSES = [
 		title: 'Java Full Stack Development Course',
 		description:
 			'Completed a comprehensive Java Full Stack Development course, gaining expertise in Java, Spring Boot, React.js, and MySQL for building scalable and responsive web applications.',
-		image: jfs, // You can add an image URL here if needed
+		image: 'assets/Java-Full-Stack.png', // You can add an image URL here if needed
 		issuedBy: 'Oranium Tech Institute',
 		date: 'Oct 2024 - Dec 2024',
 	},
@@ -98,7 +98,7 @@ export const COURSES = [
 		title: 'Data Analytics Internship',
 		description:
 			'Successfully completed the Internship Data Analytics platform from December 2023 to March 2024. Exposed to different processes and found to be Punctual, Hard Working and Inquisitive.',
-		image: intern, // You can add an image URL here if needed
+		image: 'assets/intern.jpg', // You can add an image URL here if needed
 		issuedBy: 'Shiash Info Solutions Private Limited',
 		date: '2023-12-01 - 2024-03-01',
 	},
@@ -106,7 +106,7 @@ export const COURSES = [
 		title: 'Data Analytics Certificate',
 		description:
 			'Built multiple dashboards with Power BI. Learned how to work with large datasets. Built and visualized data using Power BI.',
-		image: powerbi,
+		image: 'assets/power.jpg',
 		issuedBy: 'Atos Prayas Foundation',
 		date: '2023-08-16 - 2023-09-08',
 	},
@@ -114,7 +114,7 @@ export const COURSES = [
 		title: 'Python Certificate',
 		description:
 			'Learned Python programming language Built several mini projects to demonstrate proficiency',
-		image: python,
+		image: 'assets/python.webp',
 		issuedBy: 'SkillVertex',
 		date: '2023-08-16 - 2023-09-08',
 	},

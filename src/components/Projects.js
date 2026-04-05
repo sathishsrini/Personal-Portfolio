@@ -1,10 +1,12 @@
 'use client';
 import { PROJECTS } from '../constants/content';
+import Image from 'next/image';
+
 import { motion } from 'framer-motion';
 
 function Projects() {
 	return (
-		<div className='border-b border-neutral-900 pb-4 px-4'>
+		<div className=' border-neutral-900 pb-4 px-4'>
 			<motion.h1
 				whileInView={{ opacity: 1, y: 0 }}
 				initial={{ opacity: 0, y: -100 }}
@@ -12,7 +14,9 @@ function Projects() {
 				transition={{ duration: 1.5 }}
 				className='my-20 text-center text-4xl'
 			>
-				Projects
+				<p className='text-3xl font-bold text-center text-white mb-10'>
+					Projects
+				</p>
 			</motion.h1>
 			<div className='flex flex-wrap justify-center items-center'>
 				{PROJECTS.map((project, index) => (
@@ -24,12 +28,13 @@ function Projects() {
 						className='mb-8 flex flex-wrap lg:justify-center w-full lg:w-3/4'
 					>
 						<div className='w-full lg:w-1/4 flex justify-center lg:justify-start'>
-							<img
+							<Image
 								src={project.image}
 								width={150}
 								height={150}
 								alt={project.title}
-								className='mb-6 rounded'
+								className='mb-6 rounded object-contain'
+								priority
 							/>
 						</div>
 						<motion.div
@@ -38,7 +43,7 @@ function Projects() {
 							transition={{ duration: 0.5 }}
 							className='w-full lg:w-3/4'
 						>
-							<h6 className='mb-2 font-semibold text-center lg:text-left'>
+							<h6 className='mb-2 font-semibold text-center text-green-100 lg:text-left'>
 								{project.title}
 							</h6>
 							<p className='mb-4 text-neutral-400 text-center lg:text-left'>

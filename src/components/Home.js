@@ -21,13 +21,13 @@ export const container = (delay, scale = -100) => ({
 export default function Home() {
 	return (
 		<>
-			<div className='h-full w-full p-2 gap-3 flex flex-col md:flex-row px-20 py-8'>
+			<div className='h-full w-full p-2 gap-3 flex flex-col md:flex-row pt-28 md:pt-36 md:px-20 px-8 py-6 md:py-16'>
 				<motion.div
 					variants={container(0.1)}
 					initial='hidden'
 					whileInView='visible'
 					viewport={{ once: false }}
-					className='w-full h-full text-white py-22'
+					className='w-full h-full text-white py-8 md:py-22 '
 				>
 					<h1 className='font-bold md:text-6xl text-4xl'>Sathish S</h1>
 

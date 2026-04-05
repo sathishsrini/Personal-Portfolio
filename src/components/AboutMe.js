@@ -12,7 +12,7 @@ export default function AboutMe() {
 					About <span className='text-gray-500'>Me</span>
 				</h2>
 			</div>
-			<div className='h-full w-full p-2 gap-3 flex flex-col-reverse md:flex-row px-20 py-8'>
+			<div className='h-full w-full p-2 gap-3 flex flex-col-reverse md:flex-row md:px-20 py-8'>
 				<motion.div
 					variants={container(0)}
 					initial='hidden'
@@ -27,7 +27,7 @@ export default function AboutMe() {
 					initial='hidden'
 					whileInView='visible'
 					viewport={{ once: false }}
-					className='w-full h-full pr-16 flex justify-center pt-24 px-8'
+					className='w-full h-full flex justify-center pt-24 px-8'
 				>
 					<h4 className='mt-4 justify-center leading-relaxed text-white'>
 						Hi, I’m Sathish S, a Software Developer based in Chennai. I

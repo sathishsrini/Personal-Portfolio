@@ -28,7 +28,7 @@ const iconVariants = (duration) => ({
 
 export default function Technologies() {
 	return (
-		<div className='w-full py-16 text-white'>
+		<div className='w-full py-8 text-white px-6 md:px-10 md:py-16'>
 			<h2 className='text-3xl font-bold text-center mb-10'>Technologies</h2>
 
 			<motion.div

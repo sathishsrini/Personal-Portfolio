@@ -6,7 +6,8 @@ import Home from '../components/Home';
 import AboutMe from '../components/AboutMe';
 import Technologies from '../components/Technologies';
 import Projects from '../components/Projects';
-
+import Courses from '../components/Courses';
+import Contact from '../components/Contact';
 const geistSans = Geist({
 	variable: '--font-geist-sans',
 	subsets: ['latin'],
@@ -46,6 +47,8 @@ export default function RootLayout({
 					<AboutMe />
 					<Technologies />
 					<Projects />
+					<Courses />
+					<Contact />
 					{children}
 				</div>
 			</body>
