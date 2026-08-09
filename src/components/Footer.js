@@ -4,17 +4,17 @@ import { HiArrowUp } from 'react-icons/hi';
 
 const socials = [
 	{
-		href: 'https://www.linkedin.com/in/sathishspringbootdeveloper/',
+		href: 'https://www.linkedin.com/in/sathishsbdeveloper/',
 		icon: <BsLinkedin size={18} />,
 		label: 'LinkedIn',
 	},
 	{
-		href: 'mailto:sathishsrini499@gmail.com',
+		href: 'mailto:sathish22.sb@gmail.com',
 		icon: <AiTwotoneMail size={18} />,
 		label: 'Email',
 	},
 	{
-		href: 'https://github.com/',
+		href: 'https://github.com/sathishsrini',
 		icon: <BsGithub size={18} />,
 		label: 'GitHub',
 	},

@@ -26,14 +26,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-	title: 'Sathish S | Java Full Stack Developer',
+	title: 'Sathish S | Java Backend Developer',
 	description:
-		'Portfolio of Sathish S, a Java Full Stack Developer specializing in Spring Boot, REST APIs, and secure enterprise applications.',
+		'Portfolio of Sathish S, a Java Backend Developer specializing in Spring Boot, REST APIs, and secure enterprise applications.',
 	icons: { icon: './favicon.svg' },
 	openGraph: {
-		title: 'Sathish S | Java Full Stack Developer',
+		title: 'Sathish S | Java Backend Developer',
 		description:
-			'Portfolio of Sathish S, a Java Full Stack Developer specializing in Spring Boot, REST APIs, and secure enterprise applications.',
+			'Portfolio of Sathish S, a Java Backend Developer specializing in Spring Boot, REST APIs, and secure enterprise applications.',
 		type: 'website',
 	},
 };

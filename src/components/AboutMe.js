@@ -40,6 +40,7 @@ export default function AboutMe() {
 						src={pic}
 						alt='Sathish S portrait'
 						fill
+						sizes='(max-width: 768px) 15rem, 20rem'
 						priority
 						className='rounded-3xl object-cover border border-white/10'
 					/>

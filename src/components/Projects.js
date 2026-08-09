@@ -23,13 +23,14 @@ function Projects() {
 						className='group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur transition-colors hover:border-green-400/40'
 					>
 						<div className='relative h-44 overflow-hidden'>
-							<Image
-								src={project.image}
-								fill
-								alt={project.title}
-								priority
-								className='object-cover transition-transform duration-500 group-hover:scale-110'
-							/>
+						<Image
+							src={project.image}
+							fill
+							sizes='(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw'
+							alt={project.title}
+							priority
+							className='object-cover transition-transform duration-500 group-hover:scale-110'
+						/>
 						</div>
 
 						<div className='flex flex-1 flex-col p-6'>

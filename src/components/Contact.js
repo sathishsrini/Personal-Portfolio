@@ -93,7 +93,7 @@ function Contact() {
 					</a>
 
 					<a
-						href='https://www.linkedin.com/in/sathishspringbootdeveloper/'
+						href='https://www.linkedin.com/in/sathishsbdeveloper/'
 						target='_blank'
 						rel='noopener noreferrer'
 						className='flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur transition hover:border-green-400/40'

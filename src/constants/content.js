@@ -3,8 +3,8 @@ export const PROJECTS = [
 		title: 'E-Commerce Platform',
 		image: '/assets/ec1.jpg',
 		description:
-			'Full-stack e-commerce platform for managing product listings, user authentication, and order processing. Responsive UI with Bootstrap, Spring Boot services for CRUD operations, and MySQL for efficient data handling.',
-		technologies: ['Spring Boot', 'Bootstrap', 'MySQL', 'Thymeleaf'],
+			'Built a full-stack e-commerce backend with product catalog, order management, and secure Spring Security authentication. Implemented Spring Data JPA repositories with custom JPQL queries and designed a normalised MySQL schema for scalable data access.',
+		technologies: ['Java', 'Spring Boot', 'MySQL', 'JPA/Hibernate', 'Thymeleaf', 'Bootstrap'],
 		links: [
 			{
 				label: 'Coding Part',
@@ -17,11 +17,11 @@ export const PROJECTS = [
 		],
 	},
 	{
-		title: 'Journalist Website',
+		title: 'AI Object Detection API',
 		image: '/assets/drone.jpg',
 		description:
-			'A content-driven news portal built with PHP and MySQL, featuring article publishing, category management, and a responsive reading experience.',
-		technologies: ['PHP', 'MySQL'],
+			'Designed a RESTful Flask API serving real-time YOLOv8 object detection results, integrated with Firebase Auth and MySQL persistence. Published as a peer-reviewed journal paper.',
+		technologies: ['Python', 'Flask', 'YOLOv8', 'Firebase', 'MySQL', 'React.js'],
 	},
 	{
 		title: 'AI-Based Virtual Clinic for Rural India',
@@ -31,11 +31,11 @@ export const PROJECTS = [
 		technologies: ['HTML', 'CSS', 'Django', 'Gen AI'],
 	},
 	{
-		title: 'AI-Enabled Smart Car Parking',
+		title: 'AI Enabled Car Parking Using OpenCV',
 		image: '/assets/agri.png',
 		description:
-			'Smart parking solution using OpenCV for real-time vehicle and slot detection, with an Angular frontend and Firebase/MySQL for data storage.',
-		technologies: ['Angular', 'OpenCV', 'Firebase', 'MySQL'],
+			'Developed an AI-enabled car parking system using OpenCV and YOLOv8 to detect available parking slots in real time and guide vehicles to empty spaces.',
+		technologies: ['Python', 'OpenCV', 'YOLOv8'],
 	},
 	{
 		title: 'Personal Portfolio Webpage',
@@ -51,7 +51,7 @@ export const CONTACT = {
 	image: '/assets/passport.jpg',
 	address: '5/317, Gandiji Street, Nagathamman Nagar, Thiruninravur - 602024',
 	phoneNo: '+91 9962242351',
-	email: 'sathishsrini499@gmail.com',
+	email: 'sathish22.sb@gmail.com',
 };
 
 export const COURSES = [

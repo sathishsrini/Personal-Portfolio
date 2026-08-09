@@ -16,13 +16,13 @@ const navLinks = [
 
 const socialLinks = [
 	{
-		href: 'https://www.linkedin.com/in/sathishspringbootdeveloper/',
+		href: 'https://www.linkedin.com/in/sathishsbdeveloper/',
 		icon: <BsLinkedin size={18} />,
 		label: 'LinkedIn',
 		target: '_blank',
 	},
 	{
-		href: 'mailto:sathishsrini499@gmail.com',
+		href: 'mailto:sathish22.sb@gmail.com',
 		icon: <AiTwotoneMail size={18} />,
 		label: 'Email',
 	},

@@ -44,7 +44,7 @@ export default function Home() {
 					</h1>
 
 					<h3 className='mt-3 font-semibold text-xl text-gray-200'>
-						Java Full Stack Developer
+						Java Backend Developer
 					</h3>
 
 					<p className='mt-5 max-w-2xl mx-auto md:mx-0 text-gray-400 leading-relaxed'>
@@ -90,11 +90,12 @@ export default function Home() {
 					className='relative shrink-0'
 				>
 					<div className='absolute inset-0 -z-10 rounded-3xl bg-green-500/25 blur-3xl scale-110' />
-					<div className='w-52 h-80 sm:w-64 sm:h-96 md:w-72 md:h-[432px] lg:w-80 lg:h-[480px] rounded-3xl overflow-hidden border-2 border-white/10 shadow-2xl shadow-green-500/20'>
+					<div className='relative w-52 h-80 sm:w-64 sm:h-96 md:w-72 md:h-[432px] lg:w-80 lg:h-[480px] rounded-3xl overflow-hidden ring-2 ring-white/10 shadow-2xl shadow-green-500/20'>
 						<Image
 							src={profilePic}
 							alt='Sathish S'
 							fill
+							sizes='(max-width: 768px) 16rem, 20rem'
 							className='object-cover'
 							priority
 						/>
