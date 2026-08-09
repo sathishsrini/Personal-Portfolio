@@ -1,63 +1,54 @@
 'use client';
 import { COURSES } from '../constants/content';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
+import SectionHeading from '../components/SectionHeading';
 
 function Courses() {
 	return (
-		<>
-			<div className='border-b border-neutral-900 pb-4 px-4'>
-				<motion.h1
-					whileInView={{ opacity: 1, y: 0 }}
-					initial={{ opacity: 0, y: -100 }}
-					animate={{ opacity: 1 }}
-					transition={{ duration: 1.5 }}
-					className='my-20 text-center text-4xl'
-				>
-					<h2 className='text-3xl font-bold text-center text-white mb-10'>
-						Courses
-					</h2>
-				</motion.h1>
-				<div className='flex flex-wrap justify-center items-center'>
-					{COURSES.map((COURSES, index) => (
-						<motion.div
-							whileInView={{ opacity: 1, x: 0 }}
-							initial={{ opacity: 0, x: -100 }}
-							transition={{ duration: 0.5 }}
-							key={index}
-							className='mb-8 flex flex-wrap lg:justify-center w-full lg:w-3/4'
-						>
-							<div className='w-full lg:w-1/4 flex justify-center lg:justify-start'>
-								<img
-									src={COURSES.image}
-									width={150}
-									height={150}
-									alt={COURSES.title}
-									className='mb-6 rounded'
+		<section id='courses' className='scroll-mt-24 px-6 md:px-16 py-16 md:py-24'>
+			<SectionHeading
+				title='Courses & Certifications'
+				subtitle='Certifications and training that shaped my skills.'
+			/>
+
+			<div className='mx-auto grid max-w-6xl gap-6 md:grid-cols-2'>
+				{COURSES.map((course, index) => (
+					<motion.div
+						key={course.title}
+						whileInView={{ opacity: 1, y: 0 }}
+						initial={{ opacity: 0, y: 40 }}
+						viewport={{ once: true, amount: 0.2 }}
+						transition={{ duration: 0.5, delay: (index % 2) * 0.1 }}
+						className='group rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur transition-colors hover:border-green-400/40 hover:bg-white/10'
+					>
+						<div className='flex items-start gap-4'>
+							<div className='h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-black/40'>
+								<Image
+									src={course.image}
+									width={64}
+									height={64}
+									alt={course.title}
+									className='h-full w-full object-cover transition-transform duration-500 group-hover:scale-110'
 								/>
 							</div>
-							<motion.div
-								whileInView={{ opacity: 1, x: 0 }}
-								initial={{ opacity: 0, x: 100 }}
-								transition={{ duration: 0.5 }}
-								className='w-full lg:w-3/4'
-							>
-								<h6 className='mb-2 font-semibold text-center text-green-100 lg:text-left'>
-									{COURSES.title}
-								</h6>
-								<p className='mb-4 text-neutral-400 text-center lg:text-left'>
-									{COURSES.description}
-								</p>
+							<div>
+								<h3 className='text-lg font-semibold text-white'>
+									{course.title}
+								</h3>
+								<p className='mt-1 text-sm text-green-400'>{course.issuedBy}</p>
+							</div>
+						</div>
 
-								<div className='flex flex-wrap justify-center lg:justify-start gap-4 text-green-400'>
-									<h6>Issued by: {COURSES.issuedBy}</h6>
-									<h6>Date: {COURSES.date}</h6>
-								</div>
-							</motion.div>
-						</motion.div>
-					))}
-				</div>
+						<p className='mt-4 text-sm text-gray-400 leading-relaxed'>
+							{course.description}
+						</p>
+
+						<p className='mt-4 text-xs text-gray-500'>{course.date}</p>
+					</motion.div>
+				))}
 			</div>
-		</>
+		</section>
 	);
 }
 

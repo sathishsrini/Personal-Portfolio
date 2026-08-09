@@ -1,49 +1,89 @@
 'use client';
 import Image from 'next/image';
 import pic from '../../public/assets/picBg.png';
-import { container } from '../components/Home';
+import { fadeUp } from '../components/Home';
 import { motion } from 'framer-motion';
+import { FaCheckCircle } from 'react-icons/fa';
+import SectionHeading from '../components/SectionHeading';
+
+const highlights = [
+	'Backend specialist in Java, Spring Boot & REST APIs',
+	'Implemented JWT authentication, RBAC & CSRF protection',
+	'Restructured systems with 700+ APIs',
+	'Building secure, scalable enterprise tools',
+];
+
+const stats = [
+	{ value: '700+', label: 'APIs' },
+	{ value: '5+', label: 'Projects' },
+	{ value: '3+', label: 'Certifications' },
+];
 
 export default function AboutMe() {
 	return (
-		<>
-			<div className='flex justify-center'>
-				<h2 className='text-4xl text-white text-center'>
-					About <span className='text-gray-500'>Me</span>
-				</h2>
-			</div>
-			<div className='h-full w-full p-2 gap-3 flex flex-col-reverse md:flex-row md:px-20 py-8'>
+		<section id='about' className='scroll-mt-24 px-6 md:px-16 py-16 md:py-24'>
+			<SectionHeading
+				title='About Me'
+				subtitle='A quick look at who I am and what I bring to the table.'
+			/>
+
+			<div className='mx-auto flex max-w-6xl flex-col-reverse items-center gap-10 md:flex-row'>
 				<motion.div
-					variants={container(0)}
+					variants={fadeUp(0)}
 					initial='hidden'
 					whileInView='visible'
-					viewport={{ once: false }}
-					className='relative w-full h-[300px] md:h-[550px] lg:h-[650px]'
+					viewport={{ once: true, amount: 0.2 }}
+					className='relative w-60 h-60 sm:w-72 sm:h-72 md:w-80 md:h-80 shrink-0'
 				>
-					<Image src={pic} alt='Pic' className='object-contain' fill priority />
+					<div className='absolute inset-0 rounded-3xl bg-green-500/20 blur-2xl' />
+					<Image
+						src={pic}
+						alt='Sathish S portrait'
+						fill
+						priority
+						className='rounded-3xl object-cover border border-white/10'
+					/>
 				</motion.div>
+
 				<motion.div
-					variants={container(0, 100)}
+					variants={fadeUp(0.1)}
 					initial='hidden'
 					whileInView='visible'
-					viewport={{ once: false }}
-					className='w-full h-full flex justify-center pt-24 px-8'
+					viewport={{ once: true, amount: 0.2 }}
+					className='flex-1 text-white'
 				>
-					<h4 className='mt-4 justify-center leading-relaxed text-white'>
-						Hi, I’m Sathish S, a Software Developer based in Chennai. I
+					<p className='text-gray-400 leading-relaxed'>
+						Hi, I&apos;m Sathish S, a Software Developer based in Chennai. I
 						specialize in backend development, REST APIs, and secure application
-						design. Currently, I work as a Junior Software Developer, building
-						enterprise tools and improving system architecture. I have
-						experience with Java, Spring Boot, Python, SQL, React.js, and .NET
-						MAUI. My work includes implementing JWT authentication, RBAC, CSRF
-						protection, and restructuring systems with 700+ APIs. I enjoy
-						solving complex problems and building scalable, reliable software.
-						I’m passionate about learning new technologies and improving my
-						engineering skills. My goal is to contribute to impactful backend
-						and cloud-based applications.
-					</h4>
+						design. Currently working as a Junior Software Developer, building
+						enterprise tools and improving system architecture. I enjoy solving
+						complex problems and building scalable, reliable software.
+					</p>
+
+					<ul className='mt-6 space-y-3'>
+						{highlights.map((item) => (
+							<li key={item} className='flex items-start gap-3 text-gray-300'>
+								<FaCheckCircle className='mt-1 shrink-0 text-green-400' />
+								<span>{item}</span>
+							</li>
+						))}
+					</ul>
+
+					<div className='mt-8 grid grid-cols-3 gap-4'>
+						{stats.map((stat) => (
+							<div
+								key={stat.label}
+								className='rounded-2xl border border-white/10 bg-white/5 px-4 py-4 text-center backdrop-blur'
+							>
+								<div className='text-2xl font-bold text-green-400'>
+									{stat.value}
+								</div>
+								<div className='mt-1 text-xs text-gray-400'>{stat.label}</div>
+							</div>
+						))}
+					</div>
 				</motion.div>
 			</div>
-		</>
+		</section>
 	);
 }
