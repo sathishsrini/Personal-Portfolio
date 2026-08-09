@@ -10,6 +10,7 @@ const highlights = [
 	'Backend specialist in Java, Spring Boot & REST APIs',
 	'Implemented JWT authentication, RBAC & CSRF protection',
 	'Restructured systems with 700+ APIs',
+	'Improved ERP-to-accounting sync from 30 min to 12 min for 3,000 records via batching & server-side transformation',
 	'Building secure, scalable enterprise tools',
 ];
 
